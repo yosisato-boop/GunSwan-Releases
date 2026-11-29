@@ -15,7 +15,7 @@ GunSwan is a WonderSwan, WonderSwan Color, and SwanCrystal emulator by さっち
 GitHub’s automatically generated “Source code” archives contain this repository’s documentation. Use the Windows ZIP above to install GunSwan.
 
 - [Release notes in English](GUNSWAN_V1_2_0_RELEASE_NOTES_EN.md)
-- [Installation guide in Japanese](INSTALL.md)
+- [Windows installation and quick-start guide](INSTALL.en.md) · [日本語](INSTALL.md)
 - [Download archive and checksums](DOWNLOAD.md)
 - [Windows binary license in Japanese](GUNSWAN_V1_2_0_BINARY_LICENSE_JA.md)
 
