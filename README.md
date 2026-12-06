@@ -32,6 +32,12 @@ GitHub’s automatically generated “Source code” archives contain this repos
 
 [Watch the GunSwan introduction on YouTube](https://youtu.be/t9818Fn01jc)
 
+## Development story
+
+[From vibe coding to an AI development organization — GunSwan development case study (Japanese)](DEVELOPMENT.md)
+
+How ChatGPT and Codex were used to develop GunSwan, build a layered testing process, and manage regressions, illustrated with development data and diagrams.
+
 ## Support
 
 Questions and bug reports are welcome in English or Japanese through [GitHub Issues](https://github.com/yosisato-boop/GunSwan-Releases/issues). See the [security policy](SECURITY.md) for private security reports.
