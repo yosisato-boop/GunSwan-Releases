@@ -7,8 +7,10 @@
   "license_sha256": "71b906370f2fabdd66ff7ef37d9c44d1f9791a82c059ddfa65833b7caef04795",
   "commit": "dc770d515f47a1dc5e36bf260523562258754ee1",
   "tree": "cf6077465e93165d048cc37371e8b1d5bb5a8255",
-  "published_on": null,
-  "official_url": null,
+  "published_on": "2026-12-26",
+  "official_url": "https://github.com/yosisato-boop/GunSwan-Releases/releases/tag/v1.3.0",
   "build": "cargo build --locked --offline --release --features desktop-frontend --bins",
-  "terms_sha256": "964800809073e0ab7c19bfd0489dcde4024f7e9bc2003c3e2276c0132a8c5c92"
+  "terms_sha256": "964800809073e0ab7c19bfd0489dcde4024f7e9bc2003c3e2276c0132a8c5c92",
+  "published_at_utc": "2026-12-25T17:09:45Z",
+  "published_at_jst": "2026-12-26T02:09:45+09:00"
 }
