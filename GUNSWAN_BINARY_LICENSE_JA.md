@@ -3,13 +3,14 @@
 Copyright © 2026 さっち
 
 許諾者: さっち（個人開発）
-日本語正文 / Application version: 1.0.0 / Package revision: license-r1
+日本語正文 / Application version: 1.3.0 / Package revision: license-r1
 適用開始: 許諾者による正式な一般配布開始日（第17条及びZIP外のRelease recordで特定）
 
 ## 1. 適用対象と定義
 
 本条件は、許諾者が自ら許諾権限を持つ範囲で提供するGunSwanの実行バイナリ、
 同梱の自作素材及びsource-only replacement BOOT（以下「本体」）に適用する。
+同梱のGunPuzzle for WS及びGunPuzzle for WSCには samples/DistributionNotices.txt の別条件が適用され、本体には含まれない。
 第三者コンポーネント、利用者のROM・保存データ及び別条件を明示した文書は含まない。
 対象パッケージの名称、revision、SHA-256及び適用開始日は正式配布時の識別票で特定する。
 開発リポジトリのソースコードを公開又は提供する約束は含まれない。
@@ -140,10 +141,10 @@ Copyright © 2026 さっち
 
 ## 17. 適用開始・版・旧RCとの関係
 
-本条件は、許諾者「さっち」がGunSwan 1.0.0のpackage revision「license-r1」を正式に一般配布開始した日から、
+本条件は、許諾者「さっち」がGunSwan 1.3.0のpackage revision「license-r1」を正式に一般配布開始した日から、
 当該パッケージに適用する。内部試験・準備稿の共有や無許可の転載は、正式な一般配布開始に当たらない。
 正式一般配布開始日の具体的な暦日、公式配布場所、対象ZIPの名称・SHA-256及び本LICENSEのSHA-256は、
 許諾者の外部Release recordで一意に特定する。本LICENSEと配布識別票を同梱し、ZIP自身のSHA-256はZIP外で管理する。
-本条件はGunSwan-1.0.0-license-r1-windows-x64.zipを対象とし、従前のRCや旧ZIPの評価条件を遡及的に変更しない。
+本条件はGunSwan-1.3.0-windows-x64.zipを対象とし、従前のRCや旧ZIPの評価条件を遡及的に変更しない。
 将来の条件変更はその対象版と条件を明示し、既に有効に付与した利用許諾を一方的に遡及変更しない。
 日本語を正文とする。将来の英語版は原則参考訳とし、その位置付けを明示する。

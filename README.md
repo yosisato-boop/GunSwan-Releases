@@ -1,43 +1,20 @@
-# GunSwan
+# GunSwan Windows v1.3.0
 
-**English** · [日本語](README.ja.md)
+GunSwanはワンダースワン、ワンダースワンカラー、スワンクリスタルのゲームをパソコンで遊べるエミュレーターです。さっちが個人で開発しています。このリポジトリは配布専用です。製品ソースコードは非公開です。
 
-GunSwan is a WonderSwan, WonderSwan Color, and SwanCrystal emulator by さっち. It focuses on recreating the look of the original LCDs and letting you record, revisit, and share gameplay.
+[Windows x64 ZIP](https://github.com/yosisato-boop/GunSwan-Releases/releases/download/v1.3.0/GunSwan-1.3.0-windows-x64.zip) · [SHA-256](https://github.com/yosisato-boop/GunSwan-Releases/releases/download/v1.3.0/GunSwan-1.3.0-windows-x64.zip.sha256)
 
-## Download for Windows
+`9aea679736c2611ec37c4c320cf167f217aff7c820a236c73b9802d397604010`
 
-**[Download GunSwan v1.2.0 for Windows x64](https://github.com/yosisato-boop/GunSwan-Releases/releases/download/v1.2.0/GunSwan-1.2.0-license-r1-windows-x64.zip)** · [SHA-256 checksum](https://github.com/yosisato-boop/GunSwan-Releases/releases/download/v1.2.0/GunSwan-1.2.0-license-r1-windows-x64.zip.sha256) · [Release page](https://github.com/yosisato-boop/GunSwan-Releases/releases/tag/v1.2.0)
+Windows x64 と Visual C++ v14 Redistributable (x64) が必要です。ZIPを新しいフォルダーにすべて展開し、**gunswan-launcher.exe** を起動します。旧版は残し、登録情報、設定、保存データとROM横の .sav を移行前にバックアップしてください。
 
-1. Download and extract the Windows ZIP into a new folder.
-2. Run `gunswan-launcher.exe`.
-3. Try **GunPuzzle**, the included demo game, or open a WonderSwan ROM you have.
+Extract all files to a new folder and run **gunswan-launcher.exe**. Preserve your old installation and back up settings and saves before upgrading. The Windows executables are unsigned.
 
-GitHub’s automatically generated “Source code” archives contain this repository’s documentation. Use the Windows ZIP above to install GunSwan.
+[旧版 / Previous releases](https://github.com/yosisato-boop/GunSwan-Releases/releases) · [お問い合わせ / Issues](https://github.com/yosisato-boop/GunSwan-Releases/issues) · [非公開報告 / Security](https://github.com/yosisato-boop/GunSwan-Releases/security/advisories/new)
 
-- [Release notes in English](GUNSWAN_V1_2_0_RELEASE_NOTES_EN.md)
-- [Windows installation and quick-start guide](INSTALL.en.md) · [日本語](INSTALL.md)
-- [Download archive and checksums](DOWNLOAD.md)
-- [Windows binary license in Japanese](GUNSWAN_V1_2_0_BINARY_LICENSE_JA.md)
+[ダウンロードと照合](DOWNLOAD.md) · [変更点](GUNSWAN_V1_3_0_RELEASE_NOTES_JA.md) · [Release notes](GUNSWAN_V1_3_0_RELEASE_NOTES_EN.md) · [移行制限](KNOWN_LIMITATIONS.md)
+[本体利用条件](GUNSWAN_V1_3_0_BINARY_LICENSE_JA.md) · [GunPuzzle各作品の別条件 / Game terms](GunPuzzle-1.3.0.txt) · [脆弱性報告](SECURITY.md)
 
-## What you can do
+Launcherの「ゲームを追加…」でROMを選びます。デモ用のオリジナルパズルゲーム GunPuzzle for WS（モノクロ）と GunPuzzle for WSC（カラー）は samples にあります。
 
-- Choose a raw display or a simulated WonderSwan, WonderSwan Color, or SwanCrystal LCD.
-- Save and load states, use quick saves, and rewind gameplay.
-- Record gameplay sessions and watch them in the read-only Session Viewer.
-- Export recorded gameplay to MP4 with FFmpeg. Regular play does not require FFmpeg.
-
-## Introduction video
-
-[![GunSwan introduction video thumbnail](https://i.ytimg.com/vi/t9818Fn01jc/hqdefault.jpg)](https://youtu.be/t9818Fn01jc)
-
-[Watch the GunSwan introduction on YouTube](https://youtu.be/t9818Fn01jc)
-
-## Development story
-
-[From vibe coding to an AI development organization — GunSwan development case study (Japanese)](DEVELOPMENT.md)
-
-How ChatGPT and Codex were used to develop GunSwan, build a layered testing process, and manage regressions, illustrated with development data and diagrams.
-
-## Support
-
-Questions and bug reports are welcome in English or Japanese through [GitHub Issues](https://github.com/yosisato-boop/GunSwan-Releases/issues). See the [security policy](SECURITY.md) for private security reports.
+[StateとSessionの使い方、1.2.0からの引き継ぎ](GUNSWAN_V1_3_0_RELEASE_NOTES_JA.md) · [移行前の注意](KNOWN_LIMITATIONS.md) · [Security](SECURITY.md)
